@@ -11,8 +11,6 @@
   * [3. Install the New Plugin Version](#3-install-the-new-plugin-version)
   * [4. Configure the New Plugin](#4-configure-the-new-plugin)
 
-
-
 # Overview
 
 Direct migration between the two versions is not supported. To upgrade, you will need to first remove the old plugin and its configuration, then install and configure the new version. This process requires a hard restart of Homebridge, which is more than just using the "Restart" button in the UI.
