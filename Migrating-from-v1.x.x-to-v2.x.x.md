@@ -4,12 +4,13 @@
   * [From Accessory Plugin to Dynamic Platform Plugin](#from-accessory-plugin-to-dynamic-platform-plugin)
   * [Why this Complicated Change is Necessary](#why-this-complicated-change-is-necessary)
 * [Step-by-Step Migration Process](#step-by-step-migration-process)
-  * [1. Uninstall the Old Plugin](#1-uninstall-the-old-plugin)
-  * [2. Hard Restart Homebridge](#2-hard-restart-homebridge)
+  * [1. Take a Homebridge Backup](#1-take-a-homebridge-backup)
+  * [2. Uninstall the Old Plugin](#2-uninstall-the-old-plugin)
+  * [3. Hard Restart Homebridge](#3-hard-restart-homebridge)
     * [Power Options](#power-options)
     * [Can't Find Power Options?](#cant-find-power-options)
-  * [3. Install the New Plugin Version](#3-install-the-new-plugin-version)
-  * [4. Configure the New Plugin](#4-configure-the-new-plugin)
+  * [4. Install the New Plugin Version](#4-install-the-new-plugin-version)
+  * [5. Configure the New Plugin](#5-configure-the-new-plugin)
 
 # Overview
 
