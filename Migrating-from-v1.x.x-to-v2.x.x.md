@@ -35,7 +35,13 @@ The transition to a dynamic platform plugin architecture necessitates a clean sl
 
 # Step-by-Step Migration Process
 
-## 1. Uninstall the Old Plugin
+## 1. Take a Homebridge Backup
+
+Follow the [Homebridge Backup and Restore](https://github.com/homebridge/homebridge/wiki/Backup-and-Restore) instructions to take a backup of your current settings and plugins. It is always important to take a backup before performing large changes or migrations.
+
+If there are any issues during this migration, you can always follow the guide to restore from your backup you just took.
+
+## 2. Uninstall the Old Plugin
 
 Instead of manually editing the `config.json` file to remove the old plugin's configuration, it's recommended to uninstall the plugin through the Homebridge UI. This method is more straightforward and helps prevent potential configuration errors.
 
@@ -47,7 +53,7 @@ Instead of manually editing the `config.json` file to remove the old plugin's co
 <img width="600" alt="uninstall" src="https://github.com/regaw-leinad/homebridge-winix-purifiers/assets/395354/402bc042-da7b-4a04-8039-8943e4369f19">
 <img width="400" alt="remove config" src="https://github.com/regaw-leinad/homebridge-winix-purifiers/assets/395354/1caf5e88-1b45-4b1b-96a0-526460458577">
 
-## 2. Hard Restart Homebridge
+## 3. Hard Restart Homebridge
 
 After uninstalling the old plugin and before installing the new version, a hard restart of the Homebridge service is necessary to ensure that all changes are correctly applied. A hard restart is crucial in this migration process because it ensures that all components of Homebridge, including any residual configurations or processes from the old plugin, are completely reset. This process can be easily done through the Homebridge UI with the following steps:
 
@@ -69,7 +75,7 @@ In older versions of Homebridge, the Power Options might not be in the three-dot
 <img width="209" alt="Screenshot 2024-02-03 at 6 40 40 PM" src="https://github.com/regaw-leinad/homebridge-winix-purifiers/assets/395354/c2140fba-1b46-4166-97b8-c288417797ab">&nbsp;&nbsp;
 <img width="350" alt="Screenshot 2024-02-03 at 6 41 01 PM" src="https://github.com/regaw-leinad/homebridge-winix-purifiers/assets/395354/c40050e1-8e0c-4a84-bbc5-525a7223b43a">
 
-## 3. Install the New Plugin Version
+## 4. Install the New Plugin Version
 
 After successfully uninstalling the old plugin and performing a hard restart, you can proceed to install the new version of the plugin:
 
@@ -77,6 +83,6 @@ After successfully uninstalling the old plugin and performing a hard restart, yo
 2. Search for `homebridge-winix-purifiers`.
 3. Click **Install** next to the plugin to install the latest version.
 
-## 4. Configure the New Plugin
+## 5. Configure the New Plugin
 
 With the new plugin version installed, you'll need to configure it to connect to your Winix purifiers. Please follow the steps in the README to properly setup your new plugin version
