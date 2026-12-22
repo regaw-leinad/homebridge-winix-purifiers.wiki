@@ -1,5 +1,7 @@
 # Welcome to the homebridge-winix-purifiers wiki!
 
-### [Using a separate Winix account](https://github.com/regaw-leinad/homebridge-winix-purifiers/blob/main/docs/separate-winix-account.md)
-### [Migrating from v1.x.x to v2.x.x](https://github.com/regaw-leinad/homebridge-winix-purifiers/wiki/Migrating-from-v1.x.x-to-v2.x.x)
+The docs live in the repository now:
 
+### [README](https://github.com/regaw-leinad/homebridge-winix-purifiers#readme)
+### [Using a separate Winix account](https://github.com/regaw-leinad/homebridge-winix-purifiers/blob/main/docs/separate-winix-account.md)
+### [Manual configuration](https://github.com/regaw-leinad/homebridge-winix-purifiers/blob/main/docs/manual-configuration.md)
